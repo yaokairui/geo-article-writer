@@ -36,6 +36,13 @@
 8. Schema 结构化数据标记：国际公认，国内引擎是否解析缺实证。[经验推测]
 9. **合规表达本身就是 GEO**：医疗健康类问题各引擎审核更严，夸大表述降低被引用概率甚至触发过滤。[经验推测]
 
+### 抓取、引用与归因要分开
+
+- 页面是否被抓取，主要取决于平台开放性、公开 URL、robots/noindex、内部与外部链接、更新发现机制，不由账号简介是否标注品牌关系直接决定。[官方]
+- 身份和来源披露主要改善抓取后的实体消歧、品牌归因与信任判断。矩阵个人号应透明说明真实资料/运营关系，不伪装独立第三方。[官方+经验推测]
+- GEO 监测至少分别记录：页面是否收录、目标问题是否召回、是否被引用、是否正确归因给主实体。不能用“搜得到”代替“AI 会正确引用”。
+- 主实体明确、主题专注、结构清晰、有证据、内容新鲜，比同稿增加账号数量更重要。[官方]
+
 ## 四、常见误区（禁止）
 
 - 批量低质/洗稿/搬运：GEO 海量堆砌策略已大面积失效，轻则限流重则降权；AI 有"反营销"属性，会过滤模板化通稿。[行业报告]
@@ -59,3 +66,5 @@
 - 21财经：微信搜索变大 https://www.21jingji.com/article/20250923/herald/a6cdb8dc7c606154d8959d6ac550c50d.html
 - 钛媒体：揭秘 GEO https://www.tmtpost.com/7850160.html
 - Google 官方：针对生成式 AI 优化网站 https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn
+- OpenAI 官方：ChatGPT Search 发布者与开发者 FAQ https://help.openai.com/en/articles/12627856
+- Bing 官方：AI Performance 与引用优化说明 https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
