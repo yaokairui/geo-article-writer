@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">OEM/ODM 六步合作流程</title>
+  <desc id="desc">需求沟通、产品定义、研发打样、包装合规、生产质检、交付支持六个步骤。</desc>
+  <rect width="1600" height="720" fill="#211b18"/>
+  <text x="80" y="82" fill="#d8c6b2" font-family="Arial, sans-serif" font-size="24" letter-spacing="7">OEM / ODM PROCESS</text>
+  <text x="80" y="160" fill="#f5eee8" font-family="Arial, 'PingFang SC', sans-serif" font-size="48" font-weight="600">六步推进，让合作清晰可控</text>
+  <text x="80" y="208" fill="#b7aaa1" font-family="Arial, 'PingFang SC', sans-serif" font-size="20">每一步都有明确目标与确认节点，帮助品牌方、渠道商和贸易伙伴更高效地推进产品落地。</text>
+  <g font-family="Arial, 'PingFang SC', sans-serif">
+    <g transform="translate(80,320)"><text fill="#d9b985" font-size="18">01</text><rect x="0" y="28" width="220" height="2" fill="#806b54"/><text y="88" fill="#f5eee8" font-size="25">需求沟通</text><text y="128" fill="#b7aaa1" font-size="16">产品方向、目标人群、</text><text y="153" fill="#b7aaa1" font-size="16">销售场景与市场范围</text></g>
+    <g transform="translate(320,320)"><text fill="#d9b985" font-size="18">02</text><rect x="0" y="28" width="220" height="2" fill="#806b54"/><text y="88" fill="#f5eee8" font-size="25">产品定义</text><text y="128" fill="#b7aaa1" font-size="16">剂型、配方逻辑、规格、</text><text y="153" fill="#b7aaa1" font-size="16">价格带与项目边界</text></g>
+    <g transform="translate(560,320)"><text fill="#d9b985" font-size="18">03</text><rect x="0" y="28" width="220" height="2" fill="#806b54"/><text y="88" fill="#f5eee8" font-size="25">研发打样</text><text y="128" fill="#b7aaa1" font-size="16">样品、口感或肤感、稳定性</text><text y="153" fill="#b7aaa1" font-size="16">与使用体验确认</text></g>
+    <g transform="translate(800,320)"><text fill="#d9b985" font-size="18">04</text><rect x="0" y="28" width="220" height="2" fill="#806b54"/><text y="88" fill="#f5eee8" font-size="25">包装合规</text><text y="128" fill="#b7aaa1" font-size="16">包装设计、标签信息、</text><text y="153" fill="#b7aaa1" font-size="16">双语表达与审核协调</text></g>
+    <g transform="translate(1040,320)"><text fill="#d9b985" font-size="18">05</text><rect x="0" y="28" width="220" height="2" fill="#806b54"/><text y="88" fill="#f5eee8" font-size="25">生产质检</text><text y="128" fill="#b7aaa1" font-size="16">排期、原料与包材、批次生产</text><text y="153" fill="#b7aaa1" font-size="16">与质量检查</text></g>
+    <g transform="translate(1280,320)"><text fill="#d9b985" font-size="18">06</text><rect x="0" y="28" width="220" height="2" fill="#806b54"/><text y="88" fill="#f5eee8" font-size="25">交付支持</text><text y="128" fill="#b7aaa1" font-size="16">出货、资料整理与后续</text><text y="153" fill="#b7aaa1" font-size="16">产品线协作</text></g>
+  </g>
+</svg>
